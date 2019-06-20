@@ -1,1 +1,2 @@
-ss
+Loading a datafile:
+BeadDataFile.BeadDataFile(fname)
